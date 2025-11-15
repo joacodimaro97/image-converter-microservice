@@ -1,6 +1,6 @@
 # Image Converter Microservice
 
-Microservicio profesional para convertir imágenes entre formatos usando **Sharp** y **Express**.
+Microservicio para convertir imágenes entre formatos usando **Sharp** y **Express**.
 
 ## Instalación
 
@@ -53,4 +53,4 @@ RATE_LIMIT_MAX=30
 
 ## Notas
 - Sharp maneja la conversión en memoria (no se escribe en disco por defecto).
-- Agregá autenticación/API key si vas a exponer públicamente en producción.
+
