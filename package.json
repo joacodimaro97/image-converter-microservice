@@ -1,0 +1,33 @@
+{
+  "name": "image-converter-microservice",
+  "version": "1.0.0",
+  "description": "Microservicio de conversi\u00f3n de im\u00e1genes (Sharp, Express, Multer).",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js"
+  },
+  "keywords": [
+    "image",
+    "converter",
+    "sharp",
+    "express",
+    "microservice"
+  ],
+  "author": "generated-by-chatgpt",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "sharp": "^0.32.5",
+    "multer": "^1.4.5-lts.1",
+    "express-rate-limit": "^6.7.0",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0",
+    "dotenv": "^16.3.1",
+    "archiver": "^5.3.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
